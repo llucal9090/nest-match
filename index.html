@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Compare Temple housing room types, prices, amenities and estimated living costs.">
+<title>Nest Match | Temple housing finder</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header"><div class="header-inner"><button class="brand" data-view="home" aria-label="Nest Match home"><span class="brandmark" aria-hidden="true">N<span class="brand-dot"></span></span><span>Nest Match<small>Temple housing</small></span></button><nav aria-label="Main navigation"><button data-view="browse">Browse rooms</button><button data-view="quiz">Find my match</button><button data-view="budget">Budget</button><button data-view="map">Campus map</button><button data-view="saved">Saved <span id="saved-count" class="count">0</span></button></nav></div></header>
+<main id="main" tabindex="-1"></main>
+<footer><div><strong>Nest Match</strong><p>Independent student project. Not affiliated with Temple University.</p></div><div><a href="https://studentaffairs.temple.edu/housing/costs" target="_blank" rel="noopener">Official rates</a><a href="https://studentaffairs.temple.edu/housing/select-your-housing/housing-selection-process" target="_blank" rel="noopener">Housing selection</a><button data-view="sources">Sources &amp; methodology</button></div></footer>
+<dialog id="modal" aria-label="Housing information"><button class="modal-close" data-close aria-label="Close dialog">×</button><div id="modal-body"></div></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
